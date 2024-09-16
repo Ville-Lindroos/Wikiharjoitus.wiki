@@ -138,5 +138,9 @@ Taulukot luodaan pystyviivojen `|` ja tavuviivojen `-` avulla.
 Shift | Vaihto | Iso kirjain tai näppäinhatun ylempi merkki.
 Backspace | Askelpalautin | Poistaa kirjaimen kursorin vasemmalta puolelta.
 Delete | Korjaus | Poistaa kirjaimen kursorin oikealta puolelta.
+Space(bar) | Välilyönti | Tyhjä väli tai pelkkö aksenttimerkki.
+Tabulator (tab) | Sarkausnäppäin (sarkain) | Tyhjää, esim 4 väliä.
+Tilde |Tilde, nasaali, liudentuma | `~`-merkki.
+
 
 
