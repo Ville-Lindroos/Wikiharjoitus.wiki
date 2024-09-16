@@ -151,6 +151,6 @@ Alternative (Alt) |
 
 | Englanti | Suomi | Käyttötarkoitus |
 |---|---|---| 
-Parentheses (Braces) | Sulkeet | `(` ja `)`-merkit. Käytetään lisähuomatuksiin ja täydennyksiin. Koodissa käytetään funktioiden nimeämiseen ja kutsumiseen. `Vaihto + 8 tai 9`
-Square bracets | Hakasulkeet | `[` ja `]`-merkit. Käytetään koodissa listojen luomiseen ja listojen osien kutsumiseen. `Komentonäppäin + Alt + 8 tai 9`
-Curly bracets | Aaltosulkeet | `{` ja `}`-merkit. Käyetään koodissa kirjastojen luomiseen ja käyttämiseen. `Komentonäppäin + Alt + 7 tai 10`
+Parentheses (Braces) | Sulkeet | `(` ja `)`-merkit. Käytetään lisähuomatuksiin ja täydennyksiin. Koodissa käytetään funktioiden nimeämiseen ja kutsumiseen. `Vaihto + 8 ja 9`
+Square bracets | Hakasulkeet | `[` ja `]`-merkit. Käytetään koodissa listojen luomiseen ja listojen osien kutsumiseen. `Komentonäppäin + Alt + 8 ja 9`
+Curly bracets | Aaltosulkeet | `{` ja `}`-merkit. Käyetään koodissa kirjastojen luomiseen ja käyttämiseen. `Komentonäppäin + Alt + 7 ja 10`
