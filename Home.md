@@ -131,4 +131,12 @@ basic.forever(on_forever)
 
 ```
 
+## Taulukot ##
+Taulukot luodaan pystyviivojen `|` ja tavuviivojen `-` avulla.
+| Englanti | Suomi | Käyttötarkoitus |
+|---|---|---|
+Shift | Vaihto | Iso kirjain tai näppäinhatun ylempi merkki.
+Backspace | Askelpalautin | Poistaa kirjaimen kursorin vasemmalta puolelta.
+Delete | Korjaus | Poistaa kirjaimen kursorin oikealta puolelta.
+
 
