@@ -155,4 +155,9 @@ Parentheses (Bracket) | Sulkeet | `(` ja `)`-merkit. Käytetään lisähuomatuks
 Square bracket | Hakasulkeet | `[` ja `]`-merkit. Käytetään koodissa listojen luomiseen ja listojen osien kutsumiseen. `Komentonäppäin + Alt + 8` ja `Komentonäppäin + Alt + 9`
 Curly bracket | Aaltosulkeet | `{` ja `}`-merkit. Käyetään koodissa kirjastojen luomiseen ja käyttämiseen. `Komentonäppäin + Alt + 7` ja `Komentonäppäin + Alt + 0`
 
-> :warning:vGithubin markdown ei tue ylä- ja alaindeksejä normaalilla tavalla, vaan joudumme käyttämään **html**-tageja niiden tekemiseen.
+> :warning: Githubin markdown ei tue ylä- ja alaindeksejä normaalilla tavalla, vaan joudumme käyttämään **html**-tageja niiden tekemiseen.
+
+## Ala- ja yläindeksit
+indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä.
+Yläindeksi (superscript) saadaan aikaiseksi `<sup> indeksi </sup>` avulla. Alaindeksi (subscript) taas tehdään `<sub> indeksi </sub>` merkinnällä.
+Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava h<sup>2</sup>O
