@@ -155,4 +155,4 @@ Parentheses (Bracket) | Sulkeet | `(` ja `)`-merkit. Käytetään lisähuomatuks
 Square bracket | Hakasulkeet | `[` ja `]`-merkit. Käytetään koodissa listojen luomiseen ja listojen osien kutsumiseen. `Komentonäppäin + Alt + 8` ja `Komentonäppäin + Alt + 9`
 Curly bracket | Aaltosulkeet | `{` ja `}`-merkit. Käyetään koodissa kirjastojen luomiseen ja käyttämiseen. `Komentonäppäin + Alt + 7` ja `Komentonäppäin + Alt + 0`
 
-> :warning:
+> :warning:vGithubin markdown ei tue ylä- ja alaindeksejä normaalilla tavalla, vaan joudumme käyttämään **html**-tageja niiden tekemiseen.
