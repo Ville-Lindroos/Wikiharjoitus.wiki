@@ -147,4 +147,8 @@ Tick | Accent equ | `´`-merkki
 Slash | Kauttaviiva | `/`-merkki.
 Backslash | Kenoviiva | `\`-merkki.
 
-
+| Englanti | Suomi | Käyttötarkoitus |
+|---|---|---| 
+Parentheses | Sulkeet | `(` ja `)`-merkit. Käytetään lisähuomatuksiin ja täydennyksiin. Koodissa käytetään funktioiden nimeämiseen ja kutsumiseen.
+Square brackets | Hakasulkeet | `[` ja `]`-merkit. Käytetään koodissa listojen luomiseen ja listojen osien kutsumiseen.
+Curly brackets | Aaltosulkeet | `{` ja `}`-merkit. Käyetään koodissa kirjastojen luomiseen ja käyttämiseen.
