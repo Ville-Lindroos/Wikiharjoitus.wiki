@@ -138,7 +138,7 @@ Taulukot luodaan pystyviivojen `|` ja tavuviivojen `-` avulla.
 Shift | Vaihto | Iso kirjain tai näppäinhatun ylempi merkki.
 Backspace | Askelpalautin | Poistaa kirjaimen kursorin vasemmalta puolelta.
 Delete | Korjaus | Poistaa kirjaimen kursorin oikealta puolelta.
-Space(bar) | Välilyönti | Tyhjä väli tai pelkkö aksenttimerkki.
+Space(bar) | Välilyönti | Tyhjä väli tai pelkkä aksenttimerkki.
 Tabulator (tab) | Sarkausnäppäin (sarkain) | Tyhjää, esim 4 väliä.
 Tilde |Tilde, nasaali, liudentuma | `~`-merkki.
 Upper mark | Hattu | `^`-merkki
@@ -146,9 +146,11 @@ Back tick | Accent grav | ```-merkki. Markdown: koodin alku ja loppu.
 Tick | Accent equ | `´`-merkki
 Slash | Kauttaviiva | `/`-merkki.
 Backslash | Kenoviiva | `\`-merkki.
+Control (Ctrl) | Komentonäppäin | Käytetään muiden näppäinten kanssa niiden vaihtoehtoisten ominaisuuksien käyttämiseksi
+Alternative (Alt) | 
 
 | Englanti | Suomi | Käyttötarkoitus |
 |---|---|---| 
-Parentheses | Sulkeet | `(` ja `)`-merkit. Käytetään lisähuomatuksiin ja täydennyksiin. Koodissa käytetään funktioiden nimeämiseen ja kutsumiseen.
-Square brackets | Hakasulkeet | `[` ja `]`-merkit. Käytetään koodissa listojen luomiseen ja listojen osien kutsumiseen.
-Curly brackets | Aaltosulkeet | `{` ja `}`-merkit. Käyetään koodissa kirjastojen luomiseen ja käyttämiseen.
+Parentheses | Sulkeet | `(` ja `)`-merkit. Käytetään lisähuomatuksiin ja täydennyksiin. Koodissa käytetään funktioiden nimeämiseen ja kutsumiseen. `Vaihto + 8 tai 9`
+Square brackets | Hakasulkeet | `[` ja `]`-merkit. Käytetään koodissa listojen luomiseen ja listojen osien kutsumiseen. `Komentonäppäin + Alt + 8 tai 9`
+Curly brackets | Aaltosulkeet | `{` ja `}`-merkit. Käyetään koodissa kirjastojen luomiseen ja käyttämiseen. `Komentonäppäin + Alt + 7 tai 10`
