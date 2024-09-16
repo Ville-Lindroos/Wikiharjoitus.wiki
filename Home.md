@@ -163,6 +163,7 @@ Yläindeksi (superscript) saadaan aikaiseksi `<sup> indeksi </sup>` avulla. Alai
 Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava H<sup>2</sup>O
 
 ![kuva](https://github.com/user-attachments/assets/74fa91ee-d4f7-4f4a-8ca7-c0c45bafd133)
-![kuva](https://github.com/user-attachments/assets/5b7e57e0-704d-4667-bb5b-debb913c4a2a)
+![kuva](https://github.com/user-attachments/assets/3a864237-13a2-44bb-b5bf-097fe28db679)
+
 
 
