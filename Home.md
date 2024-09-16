@@ -161,3 +161,8 @@ Curly bracket | Aaltosulkeet | `{` ja `}`-merkit. Käyetään koodissa kirjastoj
 indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä.
 Yläindeksi (superscript) saadaan aikaiseksi `<sup> indeksi </sup>` avulla. Alaindeksi (subscript) taas tehdään `<sub> indeksi </sub>` merkinnällä.
 Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava H<sup>2</sup>O
+
+![kuva](https://github.com/user-attachments/assets/74fa91ee-d4f7-4f4a-8ca7-c0c45bafd133)
+![kuva](https://github.com/user-attachments/assets/5b7e57e0-704d-4667-bb5b-debb913c4a2a)
+
+
