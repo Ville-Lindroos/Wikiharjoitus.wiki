@@ -141,6 +141,8 @@ Delete | Korjaus | Poistaa kirjaimen kursorin oikealta puolelta.
 Space(bar) | Välilyönti | Tyhjä väli tai pelkkö aksenttimerkki.
 Tabulator (tab) | Sarkausnäppäin (sarkain) | Tyhjää, esim 4 väliä.
 Tilde |Tilde, nasaali, liudentuma | `~`-merkki.
-
-
+Upper mark | Hattu | `^`-merkki
+Back tick | Accent grav | ```-merkki. Markdown: koodin alku ja loppu.
+Tick | Accent equ | `´`
+Slash | Kauttaviiva | 
 
