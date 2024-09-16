@@ -154,3 +154,5 @@ Alternative (Alt) |
 Parentheses (Bracket) | Sulkeet | `(` ja `)`-merkit. Käytetään lisähuomatuksiin ja täydennyksiin. Koodissa käytetään funktioiden nimeämiseen ja kutsumiseen. `Vaihto + 8` ja `Vaihto + 9`
 Square bracket | Hakasulkeet | `[` ja `]`-merkit. Käytetään koodissa listojen luomiseen ja listojen osien kutsumiseen. `Komentonäppäin + Alt + 8` ja `Komentonäppäin + Alt + 9`
 Curly bracket | Aaltosulkeet | `{` ja `}`-merkit. Käyetään koodissa kirjastojen luomiseen ja käyttämiseen. `Komentonäppäin + Alt + 7` ja `Komentonäppäin + Alt + 0`
+
+> .warning:
